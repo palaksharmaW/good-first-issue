@@ -1,6 +1,21 @@
 # Contributing to Good First Issue
 
-Thanks for your interest in contributing! This guide will help you get started.
+Thanks for your interest in contributing! This guide will help you get started. 
+
+## Quick Summary
+
+**Step 1** :- Install Node.js, Bun, and uv. 
+
+**Step 2** :- Clone the repo and set up Python environment. 
+
+**Step 3** :- Copy sample data files. 
+
+**Step 4** :- Run `bun install` then `bun dev`. 
+
+**Step 5** :- Make changes on a new branch and open a PR. 
+
+> New here? Read the full guide below before getting started
+
 
 ## Prerequisites
 
@@ -111,4 +126,4 @@ If you use AI tools (Claude, Copilot, ChatGPT, etc.) when contributing:
 
 Low-quality AI-generated PRs or issues will be closed without review.
 
-_Inspired by [Ghostty's AI Policy](https://github.com/ghostty-org/ghostty/blob/main/AI_POLICY.md)._
+_Inspired by [Ghostty's AI Policy](https://github.com/ghostty-org/ghostty/blob/main/AI_POLICY.md)._.
